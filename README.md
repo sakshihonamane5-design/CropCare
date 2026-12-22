@@ -13,7 +13,7 @@
 
 ### 🌐 Live Cloud Application Links
 - 🚀 **1-Click Cloud Deployment**: [**Deploy on Streamlit Community Cloud**](https://share.streamlit.io/deploy?repository=sakshihonamane5-design/CropCare&branch=main&mainModule=streamlit_app.py)
-- 🔗 **Production App URL**: [**https://cropcare.streamlit.app**](https://cropcare.streamlit.app) *(or your Streamlit Community Cloud custom subdomain)*
+- 🔗 **Production App URL**: [**https://cropcare.streamlit.app**](https://cropcare-3xbte7pqjmkmzxseg55xby.streamlit.app) *(or your Streamlit Community Cloud custom subdomain)*
 - 💻 **Source Code Repository**: [**https://github.com/sakshihonamane5-design/CropCare**](https://github.com/sakshihonamane5-design/CropCare)
 
 ---
